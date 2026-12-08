@@ -115,7 +115,7 @@ function DisputeTab() {
             <p className="text-sm font-semibold">90 ريال {disputed && <span className="ms-2 rounded-full bg-muted px-2 py-0.5 text-xs text-muted-foreground">معلّق للمراجعة</span>}</p>
           </div>
           <button disabled={disputed} onClick={() => setDisputed(true)}
-            className="shrink-0 rounded-xl bg-destructive px-4 py-2 text-sm font-semibold text-destructive-foreground transition hover:opacity-90 disabled:bg-muted disabled:text-muted-foreground">
+            className={`shrink-0 rounded-xl px-4 py-2 text-sm font-semibold transition ${disputed ? "bg-muted text-muted-foreground" : "bg-destructive text-destructive-foreground hover:opacity-90"}`}>
             {disputed ? "تم الاعتراض" : "اعتراض سريع"}
           </button>
         </li>
